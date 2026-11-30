@@ -31,6 +31,15 @@ I'm a **software developer** building full-stack web products and AI-powered app
 - [**GEOSOS**](https://github.com/sepsarip/GEOSOS) — Android panic button sharing live location with
   emergency contacts (Kotlin)
 
+## 🌐 Open Source Contributions
+
+- [**storytold/figcraft**](https://github.com/storytold/figcraft) ![Stars](https://img.shields.io/github/stars/storytold/figcraft?style=flat&color=gold) — Open-source interface design & prototyping tool written in pure Rust.
+  - [**#2662**](https://github.com/storytold/figcraft/pull/2662) *(Merged)*: Fixed viewport overflow on component & Dev Mode variant dropdowns with height-capped scrollable popups and a 50-variant regression test.
+  - [**#2629**](https://github.com/storytold/figcraft/pull/2629) *(Merged)*: Anchored the Preferences Language dropdown popup so it scrolls cleanly across all LTR and RTL locales without jumping sideways.
+- [**xpf0000/FlyEnv**](https://github.com/xpf0000/FlyEnv) ![Stars](https://img.shields.io/github/stars/xpf0000/FlyEnv?style=flat&color=gold) — Cross-platform all-in-one local web & dev environment manager.
+  - [**#912**](https://github.com/xpf0000/FlyEnv/pull/912) *(Merged)*: Fixed Linux `cloudflared` installation by automatically setting the executable permission bit after download.
+  - [**#870**](https://github.com/xpf0000/FlyEnv/pull/870) *(Merged)*: Completed missing Indonesian (`id`) localization keys for the Podman module to match the English locale.
+
 ## 🛠️ Tech I Work With
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
