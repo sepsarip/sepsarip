@@ -37,6 +37,7 @@ I'm a **software developer** building full-stack web products and AI-powered app
   - [**#2662**](https://github.com/storytold/figcraft/pull/2662) *(Merged)*: Fixed viewport overflow on component & Dev Mode variant dropdowns with height-capped scrollable popups and a 50-variant regression test.
   - [**#2629**](https://github.com/storytold/figcraft/pull/2629) *(Merged)*: Anchored the Preferences Language dropdown popup so it scrolls cleanly across all LTR and RTL locales without jumping sideways.
 - [**xpf0000/FlyEnv**](https://github.com/xpf0000/FlyEnv) ![Stars](https://img.shields.io/github/stars/xpf0000/FlyEnv?style=flat&color=gold) — Cross-platform all-in-one local web & dev environment manager.
+  - [**#983**](https://github.com/xpf0000/FlyEnv/pull/983) *(Merged)*: Added hover tooltips for the sidebar toggle and collapsed menu items in Vue/Element Plus, localized across 34 locales.
   - [**#912**](https://github.com/xpf0000/FlyEnv/pull/912) *(Merged)*: Fixed Linux `cloudflared` installation by automatically setting the executable permission bit after download.
   - [**#870**](https://github.com/xpf0000/FlyEnv/pull/870) *(Merged)*: Completed missing Indonesian (`id`) localization keys for the Podman module to match the English locale.
 
