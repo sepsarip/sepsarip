@@ -73,5 +73,6 @@ I'm a **software developer** building full-stack web products and AI-powered app
 <p align="left">
   <a href="https://www.linkedin.com/in/sep-sarip-hidayattuloh/"><img src="https://img.shields.io/badge/-Sep%20Sarip%20Hidayattuloh-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://instagram.com/sepsarip"><img src="https://img.shields.io/badge/-@sepsarip-E4405F?style=for-the-badge&logo=Instagram&logoColor=white"/></a>
+  <a href="https://medium.com/@sepsarip"><img src="https://img.shields.io/badge/-@sepsarip-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
   <a href="https://sepsarip.github.io/"><img src="https://img.shields.io/badge/-Portfolio%20Site-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </p>
